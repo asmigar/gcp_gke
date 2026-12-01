@@ -3,14 +3,14 @@
 # Define the remote state
 remote_state {
   generate = {
-    path = "backend.tf"
+    path      = "backend.tf"
     if_exists = "overwrite"
   }
   backend = "gcs"
   config = {
-    bucket = "gcp_gke"
-    prefix = path_relative_to_include()
-    project = "primeval-jet-515106-d4"
+    bucket   = "gcp_gke"
+    prefix   = path_relative_to_include()
+    project  = "primeval-jet-515106-d4"
     location = "us-central1"
   }
 }
@@ -20,7 +20,7 @@ terraform {
 }
 
 inputs = {
-  project_id           = "primeval-jet-515106-d4"
+  project_id            = "primeval-jet-515106-d4"
   region                = "us-central1"
   cluster_name          = "main-cluster"
   node_count            = 1
