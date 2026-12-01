@@ -1,0 +1,40 @@
+# Terraform / Terragrunt - General
+**/.terraform/**
+**/.terragrunt-cache/**
+**.terraform.env**
+
+# Terraform State files (Never commit these!)
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+*.tfstate.backup.json
+*.tfstate.lock.iclock
+
+# Variables and Secrets
+*.tfvars
+*.tfvars.json
+.secrets
+*.env
+.env.*
+
+# Local configuration files
+.terraformrc
+terraform.rc
+.terraform.rc
+
+# IDE / Editor specific
+.vscode/
+.idea/
+*.swp
+*.sod
+.DS_Store
+.DS_Store?
+
+# Binary files and logs
+*.exe
+*.msi
+*.log
+*.bin
+
+# Terragrunt specific (if using specific naming)
+.terragrunt.env
